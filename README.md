@@ -1,6 +1,6 @@
-<h1 align="center">Hi! I'm Mohit Sharma</h1>
+<h1 align="center">👋 Hey, I'm Mohit Sharma</h1>
 
-Full Stack Developer • Problem Solver
+A Full Stack Developer & Problem Solver
 -------------------------------------
 
 
