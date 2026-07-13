@@ -4,19 +4,16 @@ Hi ![](https://user-images.githubusercontent.com/18350557/176309783-0785949b-912
 Full Stack Developer • Problem Solver
 -------------------------------------
 
+
 💡 I believe great software isn't just about writing code.
-
 It's about solving problems,
-
 building scalable systems,
-
 creating intuitive experiences,
-
 and continuously learning.
 
 * 🌍  I'm based in Jaipur, Rajasthan, India
 * ✉️  You can contact me at [mohitsharma.dev@outlook.com](mailto:mohitsharma.dev@outlook.com)
-* 🚀  I'm currently working on [Sembark](http://sembark.com)
+* 🚀  I'm currently working at [Sembark](http://sembark.com)
 * 💬  Ask me about If it can be automated, I'll probably automate it.
 
 <p align="left">
